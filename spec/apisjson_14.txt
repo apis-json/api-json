@@ -415,7 +415,8 @@ Properties Elements:
  * TermsOfService
  * InterfaceLicense
  * StatusPage
- * Pricing
+ * Pricing    (url MAY point to a machine-readable pricing document conforming to the
+               API Commons Plans schema: https://github.com/api-commons/plans)
  * Forums
  * AlertsTwitterHandle
 
