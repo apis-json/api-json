@@ -71,17 +71,29 @@ I doubt we will see many new additions like commons and country. In the future m
 *   Incentivize the development of more <span style="text-decoration: underline;">meaningful tooling that employs APIs.json</span>, and uses it to better serve the API life cycle.
 *   Continue to <span style="text-decoration: underline;">add new API property elements</span>, making sure as many of them as possible evolve to be machine readable, as well as first class citizens in the APIs.json specification.
 
-**Other Links**
-* [APIs.json Website](http://apisjson.org/)
-* [APIs.json Github Repo](https://github.com/apis-json/api-json) 
-* [APis.io via the website](http://apis.io/)
-* [Submit Issues](https://github.com/apis-json/api-json/issues/new). 
-* 
-**Next Steps**
-* Stories, stories, and more stories.
-* Current release: 0.21
-  *   prompts collection (AI prompts) at the top and API level
-  *   rules collection (Spectral / governance rulesets) at the top and API level
-  *   workflows collection (Arazzo and other workflows) at the top and API level
-  *   kind property for classifying the entity described
-  *   Reserved-word vocabulary promoted from real-world usage and the JSON Schema type list brought back in sync
+## Current release: 0.26
+
+The specification text and JSON Schema for each version are in [`spec/`](spec/). The current version is **0.26**: [specification](spec/apisjson_0.26.txt) · [schema](spec/schema_0.26.yml) · [what's new](https://apisjson.org/2026/12/18/whats-new-in-apis-json-026/).
+
+| Version | Highlights | Release post | Diff |
+|---|---|---|---|
+| 0.26 | APIsJSON, data, terms and AI-preference types; accessModel and deliveryModel; gRPC and OpenRPC | [post](https://apisjson.org/2026/12/18/whats-new-in-apis-json-026/) | [0.25 → 0.26](https://github.com/apis-json/diff/compare/v0.25...v0.26) |
+| 0.25 | Text, examples and schema agree; extensions written; privacy, regulation and agent types | [post](https://apisjson.org/2026/11/07/whats-new-in-apis-json-025/) | [0.24 → 0.25](https://github.com/apis-json/diff/compare/v0.24...v0.25) |
+| 0.24 | `/.well-known/apis.json` under RFC 8615 | [post](https://apisjson.org/2026/10/13/whats-new-in-apis-json-024/) | [0.23 → 0.24](https://github.com/apis-json/diff/compare/v0.23...v0.24) |
+| 0.23 | Precision vocabulary release | [post](https://apisjson.org/2026/08/19/whats-new-in-apis-json-023/) | [0.22 → 0.23](https://github.com/apis-json/diff/compare/v0.22...v0.23) |
+| 0.22 | Coverage release: real-world types promoted | [post](https://apisjson.org/2026/08/11/whats-new-in-apis-json-022/) | [0.21 → 0.22](https://github.com/apis-json/diff/compare/v0.21...v0.22) |
+| 0.21 | prompts, rules and workflows collections; kind | [post](https://apisjson.org/2026/06/26/whats-new-in-apis-json-021/) | [0.20 → 0.21](https://github.com/apis-json/diff/compare/v0.20...v0.21) |
+
+Every version is tagged in this repository and published as a [release](https://github.com/apis-json/api-json/releases).
+
+## Validating changes
+
+`scripts/validate_spec.py` runs on every pull request that touches `spec/`. It fails if a schema is not valid JSON Schema, if the newest version's examples do not validate against its schema, or if the reserved-words listing names a type the schema rejects. With `--report` it also reports how the live indexes on the [apisjson.org showcase](https://apisjson.org/) fare.
+
+## Links
+
+* [APIs.json website](https://apisjson.org/) and [about the specification](https://apisjson.org/about/)
+* [Reserved words](https://apisjson.org/format/reservedwords)
+* [Version diffs](https://github.com/apis-json/diff)
+* [APIs.io](https://apis.io/), the search engine built on APIs.json
+* [Open an issue](https://github.com/apis-json/api-json/issues/new)
