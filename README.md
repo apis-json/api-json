@@ -1,8 +1,3 @@
-# APIs.json
-This is the website for the API.json API discovery format.
+# Redirect
 
-Visit the public site at: http://apisjson.org
-
-Engage with us on Twitter at: https://twitter.com/APIsjson
-
-Contribute using Github issues: https://github.com/api-commons/api-json/issues
+This branch publishes apis-json.github.io/api-json/, which now redirects to [apisjson.org](https://apisjson.org/). The site that used to live here is in this branch's history, last updated 2020-09-05.

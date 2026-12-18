@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>APIs.json has moved to apisjson.org</title>
+<meta name="robots" content="noindex">
+<script>
+  // Old deep links: /api-json/<path> -> apisjson.org/<path>; the old /format.html is the spec.
+  var p = location.pathname.replace(/^\/api-json/, "") || "/";
+  if (p === "/format.html" || p === "/format/") p = "/format/apisjson_0.26.txt";
+  location.replace("https://apisjson.org" + p + location.search + location.hash);
+</script>
+<meta http-equiv="refresh" content="0; url=https://apisjson.org/">
+</head>
+<body>
+<p>APIs.json lives at <a href="https://apisjson.org/">apisjson.org</a>.</p>
+</body>
+</html>
