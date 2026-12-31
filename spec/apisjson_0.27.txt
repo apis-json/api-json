@@ -225,8 +225,11 @@ Table of Contents
         * image [Optional]: URL of an image which can be used as an "icon" for the API if displayed by a search engine.
         * created [Optional]: date of creation of the api
         * modified [Optional]: date of last modification of the api
-        * humanUrl: Web URL corresponding to human readable information about the API.
-        * baseUrl: Web URL corresponding to the root URL of the API or primary endpoint.
+        * humanURL [Optional]: Web URL corresponding to human readable information about the API.
+        * baseURL [Optional]: Web URL corresponding to the root URL of the API or primary endpoint.
+          Through 0.26 this section printed these two as humanUrl and baseUrl, while the schema and the
+          examples used humanURL and baseURL. Both lowercase spellings remain valid as deprecated
+          alternates, and a consumer SHOULD read humanUrl or baseUrl when humanURL or baseURL is absent.
         * version [Optional]: String representing the version number of the API this description refers to.
         * tags: (collection) [Optional]: this is a list of descriptive strings which identify the API.
       as an array.
@@ -1128,6 +1131,23 @@ a standard document, and accepts one more spelling.
    apis-json/api-json#138.
  * LlmsFullText and LLMsFullText are accepted as alternate spellings of LLMsFullTxt, matching the
    LlmsText spelling already accepted for llms.txt. From apis-json/api-json#140.
+ * humanURL and baseURL are spelled as the schema and the examples always spelled them. Section 3.3
+   printed humanUrl and baseUrl from at least 0.16 to 0.26, and 17 of 345 self-hosted indexes, Bump.sh
+   among them, followed the text: their API URLs were invisible to any consumer reading humanURL.
+   Both lowercase spellings remain valid as deprecated alternates, and consumers SHOULD read them when
+   the canonical one is absent.
+
+ Promoted types, by measured use. Counted across 345 live, self-hosted indexes and 57,630 indexes in
+ the APIs.io catalog.
+
+ Governance                     5 self-hosted, 72 catalog   an API governance policy or programme
+ Methodology                    5 self-hosted, 28 catalog   how a data, rating or index product is made
+ MCPDocumentation               4 self-hosted, 46 catalog   documentation for an MCP server
+
+ Ten alternate spellings, all from self-hosted indexes: OAuth (8 publishers) for Authentication,
+ Onboarding (4) for APIOnboarding, A2AEndpoint (3) for A2A, Github (3) for GitHub, Skills, Package,
+ Model Context Protocol, x402Discovery and InteractiveDocumentation (2 each) for AgentSkills, Packages,
+ ModelContextProtocol, X402 and Playground, and Explorer for Playground.
 
 ----NEW IN 0.26
 
@@ -1585,6 +1605,15 @@ Maintainer Elements:
  * The Person or Organization elements in section 3.3 (FN, email, url, organizationName,
    adr, tel, X-twitter, X-github, photo, vCard), plus extensions.
 
+ Registered in 0.27:
+
+ Governance & Methodology:
+ * Governance               [NEW in 0.27]
+ * Methodology              [NEW in 0.27]
+
+ Agent & AI Surface:
+ * MCPDocumentation         [NEW in 0.27]
+
  Registered in 0.26:
 
  Discovery & Catalog:
@@ -1763,4 +1792,7 @@ Maintainer Elements:
  OAuthAuthorizationServerMetadata (AuthorizationServerMetadata); Errors
  (ErrorCodes); SLA (ServiceLevelAgreement); RSS, RSSFeed (BlogRSS); LegalNotice
  (Imprint); AboutUs (About); Investors (InvestorRelations); APIsJson (APIsJSON),
- and, new in 0.27: LlmsFullText, LLMsFullText (LLMsFullTxt)
+ and, new in 0.27: LlmsFullText, LLMsFullText (LLMsFullTxt); OAuth (Authentication);
+ Onboarding (APIOnboarding); A2AEndpoint (A2A); Skills (AgentSkills); Package (Packages);
+ Model Context Protocol (ModelContextProtocol); x402Discovery (X402); InteractiveDocumentation,
+ Explorer (Playground); Github (GitHub)
