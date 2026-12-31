@@ -71,12 +71,13 @@ I doubt we will see many new additions like commons and country. In the future m
 *   Incentivize the development of more <span style="text-decoration: underline;">meaningful tooling that employs APIs.json</span>, and uses it to better serve the API life cycle.
 *   Continue to <span style="text-decoration: underline;">add new API property elements</span>, making sure as many of them as possible evolve to be machine readable, as well as first class citizens in the APIs.json specification.
 
-## Current release: 0.26
+## Current release: 0.27
 
-The specification text and JSON Schema for each version are in [`spec/`](spec/). The current version is **0.26**: [specification](spec/apisjson_0.26.txt) · [schema](spec/schema_0.26.yml) · [what's new](https://apisjson.org/2026/12/18/whats-new-in-apis-json-026/).
+The specification text and JSON Schema for each version are in [`spec/`](spec/). The current version is **0.27**: [specification](spec/apisjson_0.27.txt) · [schema](spec/schema_0.27.yml) · [what's new](https://apisjson.org/2026/12/30/whats-new-in-apis-json-027/).
 
 | Version | Highlights | Release post | Diff |
 |---|---|---|---|
+| 0.27 | publisherType; kind narrowed to scope; Plans for machine-readable pricing; humanURL/baseURL text fixed; Governance, Methodology, MCPDocumentation | [post](https://apisjson.org/2026/12/30/whats-new-in-apis-json-027/) | [0.26 → 0.27](https://github.com/apis-json/diff/compare/v0.26...v0.27) |
 | 0.26 | APIsJSON, data, terms and AI-preference types; accessModel and deliveryModel; gRPC and OpenRPC | [post](https://apisjson.org/2026/12/18/whats-new-in-apis-json-026/) | [0.25 → 0.26](https://github.com/apis-json/diff/compare/v0.25...v0.26) |
 | 0.25 | Text, examples and schema agree; extensions written; privacy, regulation and agent types | [post](https://apisjson.org/2026/11/07/whats-new-in-apis-json-025/) | [0.24 → 0.25](https://github.com/apis-json/diff/compare/v0.24...v0.25) |
 | 0.24 | `/.well-known/apis.json` under RFC 8615 | [post](https://apisjson.org/2026/10/13/whats-new-in-apis-json-024/) | [0.23 → 0.24](https://github.com/apis-json/diff/compare/v0.23...v0.24) |
